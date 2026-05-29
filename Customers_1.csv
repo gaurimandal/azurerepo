@@ -1,0 +1,11 @@
+customer_id,customer_name,email,city,country,signup_date
+1,John Doe,john.doe@gmail.com,New York,USA,15-01-2024
+2,Alice Smith,alice.smith@yahoo.com,London,UK,10-02-2024
+3,Rahul Sharma,rahul.sharma@gmail.com,Mumbai,India,05-03-2024
+4,Emma Wilson,emma.wilson@hotmail.com,Sydney,Australia,25-01-2024
+5,Michael Brown,michael.brown@gmail.com,Toronto,Canada,12-04-2024
+6,Priya Verma,priya.verma@yahoo.com,Delhi,India,18-02-2024
+7,David Miller,david.miller@gmail.com,Berlin,Germany,30-03-2024
+8,Sophia Taylor,sophia.taylor@hotmail.com,Paris,France,08-01-2024
+9,Arjun Patel,arjun.patel@gmail.com,Ahmedabad,India,01-04-2024
+10,Olivia Johnson,olivia.johnson@yahoo.com,Dubai,UAE,20-05-2024
